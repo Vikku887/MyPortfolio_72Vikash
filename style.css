@@ -1,0 +1,216 @@
+*{
+    margin: 0;
+    Padding:0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color:#fff;
+    line-height: 1.6;
+}
+html{
+    scroll-behavior: smooth;
+}
+section{
+    padding: 60px 10%;     /*all section ke liye padding*/
+}
+/*Navbar Section*/
+header{
+    background: #111827;
+    padding:20px 10%;
+}
+.navbar{
+    display:flex;
+    justify-content: space-between;      
+    align-items: center;
+}
+.logo{
+    color: #38bdf8
+}
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap:20px
+}
+.nav-links a{
+    text-decoration: none;
+    color:#fff;
+    transition: 0.3s;
+}
+.nav-links a:hover{
+    color:#338db3;
+}
+.menu-toggle{
+    display:none;
+    font-size: 28px;
+    cursor:pointer;
+}
+/*vikash section*/
+.vikash{
+    text-align: center;
+    padding: 100px 10%;
+}
+.vikash h1 span{
+    color:#38dbf8
+}
+.vikash button{
+    margin-top: 20px;
+    padding:10px 20px;
+    border:none;
+    background:linear-gradient(45deg,#38bdf8,#9333ea);
+    color:#fff;
+    cursor: pointer;
+    border-radius:5px;
+    transition: 0.3s;
+}
+.vikash button:hover{
+    transform: scale(1.1);
+}
+.about{
+    padding: 80px 10%;
+}
+.about{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap:50px;
+}
+.about-container{
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    gap:50px;
+    flex-wrap:wrap;
+
+}
+.about-text{
+    flex:1;
+    max-width: 500px;
+
+}
+.about-text h2{
+    font-size: 32px;
+    margin-bottom:20px ;
+    color:#38dbf8
+}
+.about-text p{
+    font-size: 18px; 
+    line-height: 1.6;
+}
+
+.about-image{               /*image section to design*/
+    flex:1;
+    text-align:right;
+}
+.about-image img{
+    width:450px;
+    height:450px; 
+    border-radius:110px 10px 250px 0;
+    object-fit: cover;
+    border:2px solid #38dbf8;
+    box-shadow:0 0 20px #38dbf8;
+
+
+}
+.profile-image{
+    width: 300px;
+    height: auto;
+    background: transparent;
+}
+.skills{                      /*skills section*/
+    text-align: center;
+}
+.skill-box{
+    display: inline-block;
+    background: #1f2937;
+    padding: 15px 25px;
+    margin: 10px;
+    border-radius: 5px;
+}
+.skills span{
+    color:#38dbf8;
+}
+.hobbies{            /*hobbies section*/
+    text-align: center;
+}
+.hobbies span{
+    color:#38dbf8;
+}
+.projects{                 /*projects section */
+    text-align: center;
+}
+.project-card{
+    display: inline-block;
+    background:#1f2937 ;
+    padding:30px;
+    margin: 20px;
+    border-radius: 10px;
+    width:250px;
+    transition: 0.3s;
+}
+.project-card:hover{
+    transform: translate(-15px);
+}
+.projects span{
+    color:#38dbf8;
+}
+.contact form{        /*contact section design*/
+    display:flex;
+    flex-direction: column;
+    gap:12px;
+    max-width: 400px;
+    margin: auto;
+}
+.contact input,
+.contact textarea{
+    padding: 10px;
+    border:none;
+    border-radius:5px;
+}
+.contact button{
+    padding: 10px;
+    background: #38dbf8;
+    border: none;
+    cursor: pointer;
+    color:white;
+}
+.contact span{
+    color: #38dbf8;
+}
+footer{
+    text-align:center ;
+    padding: 20px;
+    background:#111827;
+}
+@media (max-width: 992px){   /*responsive design for medium screens*/
+    .nav-links{
+        gap:10px;
+    }
+    .project-card{
+        width:45%;
+    }   
+}
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction: row;
+    }
+
+    .menu-toggle{
+        display:block;
+    }
+
+    .nav-links{
+        display:none;
+        flex-direction: column;
+        width:100%;
+        background:#111827;
+        padding:15px 0;
+    }
+
+    .nav-links.active{
+        display:flex;
+    }
+}

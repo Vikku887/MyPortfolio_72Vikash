@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Vikash kumar | My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">        <!--Navbar-->
+        <h2 class="logo">MyPortfolio</h2>
+        <div class="menu-toggle" id="menu-toggle">
+        <svg width="25px" height="25" viewbox="0 0 100 80" fill="white">
+            <rect width="100" height="15"></rect>
+            <rect y="30" width="100" height="15"></rect>
+            <rect y="60" width="100" height="15"></rect>
+        </svg>
+        </div>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">skill</a></li>
+            <li><a href="#hobbies">hobbies</a></li>
+            <li><a href="#project">Project</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="https://github.com/Vikku887" target="_blank" rel="noopener noreferrer">
+                GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/vikash-kumar-3a4b8230b/" target="_blank" rel="noopener noreferrer">
+                LinkedIn</a></li>
+        </ul>
+        </nav>
+    </header>
+    <section id="home" class="vikash">           <!--Section  Home area-->
+        <h1>Hello, I'm<span>Vikash</span> kumar</h1>
+        <p>Frontend Developer | Creative Designer | Video Creator</p>
+        <button>Hire Me</button>
+    </section>
+    <section id="about" class="about">           <!--Section About area-->
+        <div class="about-container">
+            <div class="about-image">
+                <img src="photo.png" alt="vikash image" class="profile-image">
+            </div>
+            <div class="about-text">
+            <h2>About Me</h2>
+            <p>I am a passionate Frontend Developer with strong skills in HTML, CSS, and JavaScript. I love building responsive and user-friendly websites.</p>
+            </div>
+        </div>    
+    </section>
+    <section id="skills" class="skills">           <!-- its Skills Section -->
+        <h2> My <span>Skills</span></h2>
+        <div class="skill-box">HTML</div>
+        <div class="skill-box">CSS</div>
+        <div class="skill-box">JavaScript</div>
+        <div class="skill-box">Basic Python</div>
+    </section>
+    <section id="hobbies" class="hobbies">
+        <h2>My<span>Hobbies</span></h2>
+        <p>I enjoy video creation, sketch drawing, cooking, listening to music, reading books, and creative designing.</p>
+    </section>    
+    <section id ="project" class="projects">
+        <h1>My<span>Projects</span></h1>
+        <div class="project-card">My portfolio</div>
+        <div class="project-card">Weather application(API)</div>
+        <div class="project-card">English Speaking App</div> 
+    </section>
+    <section id="contact" class="contact">  <!--Contact Section-->
+        <h1><span>Contact</span> Me</h1>
+        <form action="js" method="post">
+        <input type="text"name="name" placeholder="Enter your name:" required><br>
+        <input type="email"name="email" placeholder="Enter your email:" required><br>
+        <input type="tel"name="mobile" pattern="[0-9]{10}" placeholder="Enter 10 digit number:" required><br>
+        <textarea placeholder="Your Message"></textarea>
+        <button type="submit">Send</button>
+        </form>
+    </section>
+    <footer>                        <!--Footer -->
+        <p>&copy;2026 All Rights Reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
